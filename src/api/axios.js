@@ -3,7 +3,7 @@ import axios from 'axios'
 // .env.example documents VITE_API_BASE_URL, but nothing was actually
 // reading it — the base URL was hardcoded. Wired it up properly here so
 // changing the env var (or Vite mode) actually takes effect.
-export const API = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8080'
+export const API = 'https://banking-application-backend-production.up.railway.app/'
 
 const axiosInstance = axios.create({
   baseURL: API,
